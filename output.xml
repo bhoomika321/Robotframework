@@ -1,0 +1,1018 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.5 on win32)" generated="2025-09-02T13:07:09.106888" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\Users\bhoomika.n\Desktop\Robot_Task\tests">
+<suite id="s1-s1" name="Empty Login" source="C:\Users\bhoomika.n\Desktop\Robot_Task\tests\Empty_Login.robot">
+<test id="s1-s1-t1" name="Invalid login Test" line="9">
+<kw name="Open OrangeHRM Login Page" owner="login_page">
+<kw name="Get Json Value" owner="env_loader">
+<msg time="2025-09-02T13:07:09.547325" level="INFO">${url} = https://opensource-demo.orangehrmlive.com/web/index.php/auth/login</msg>
+<var>${url}</var>
+<arg>C:\\Users\\bhoomika.n\\Desktop\\Robot_Task\\Pages/../config.json</arg>
+<arg>URL</arg>
+<status status="PASS" start="2025-09-02T13:07:09.546532" elapsed="0.000900"/>
+</kw>
+<kw name="Get Json Value" owner="env_loader">
+<msg time="2025-09-02T13:07:09.548258" level="INFO">${browser} = chrome</msg>
+<var>${browser}</var>
+<arg>C:\\Users\\bhoomika.n\\Desktop\\Robot_Task\\Pages/../config.json</arg>
+<arg>BROWSER</arg>
+<status status="PASS" start="2025-09-02T13:07:09.547729" elapsed="0.000571"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:09.548756" level="INFO">Opening browser 'chrome' to base url 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'.</msg>
+<arg>${url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-02T13:07:09.548484" elapsed="4.894633"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-02T13:07:14.443674" elapsed="0.043815"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:09.545611" elapsed="4.942184"/>
+</kw>
+<kw name="Empty login" owner="login_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${USERNAME_FIELD}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T13:07:14.489609" elapsed="0.462701"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:14.953352" level="INFO">Typing text '' into text field '//input[@name='username']'.</msg>
+<arg>${USERNAME_FIELD}</arg>
+<arg>${EMPTY}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:14.952554" elapsed="0.074452"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:15.028601" level="INFO">Typing text '' into text field '//input[@name='password']'.</msg>
+<arg>${PASSWORD_FIELD}</arg>
+<arg>${EMPTY}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:15.027245" elapsed="0.074399"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-02T13:07:19.102810" level="INFO">Slept 4 seconds.</msg>
+<arg>4</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-02T13:07:15.101958" elapsed="4.001123"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:14.488679" elapsed="4.614682"/>
+</kw>
+<kw name="Click Login" owner="login_page">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:19.106043" level="INFO">Clicking button '//button[@type='submit']'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:19.105463" elapsed="0.211405"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:19.104639" elapsed="0.212423"/>
+</kw>
+<kw name="Verify Empty Login Error" owner="login_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${REQUIRED}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T13:07:19.318258" elapsed="0.034828"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:19.371099" level="INFO">Current page contains element '//span[@class='oxd-text oxd-text--span oxd-input-field-error-message oxd-input-group__message']'.</msg>
+<arg>${REQUIRED}</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2025-09-02T13:07:19.353584" elapsed="0.017770"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:19.317626" elapsed="0.054003"/>
+</kw>
+<kw name="Close Browser Session" owner="login_page">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-09-02T13:07:19.373666" elapsed="2.288288"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:19.372823" elapsed="2.289478"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:09.544220" elapsed="12.119262"/>
+</test>
+<status status="PASS" start="2025-09-02T13:07:09.154621" elapsed="12.511099"/>
+</suite>
+<suite id="s1-s2" name="Form Filling" source="C:\Users\bhoomika.n\Desktop\Robot_Task\tests\Form_Filling.robot">
+<test id="s1-s2-t1" name="Form Filling" line="7">
+<kw name="Open OrangeHRM Login Page" owner="Form_Page">
+<kw name="Get Json Value" owner="env_loader">
+<msg time="2025-09-02T13:07:21.708101" level="INFO">${url} = https://opensource-demo.orangehrmlive.com/web/index.php/auth/login</msg>
+<var>${url}</var>
+<arg>C:\\Users\\bhoomika.n\\Desktop\\Robot_Task\\Pages/../config.json</arg>
+<arg>URL</arg>
+<status status="PASS" start="2025-09-02T13:07:21.706907" elapsed="0.001406"/>
+</kw>
+<kw name="Get Json Value" owner="env_loader">
+<msg time="2025-09-02T13:07:21.709548" level="INFO">${browser} = chrome</msg>
+<var>${browser}</var>
+<arg>C:\\Users\\bhoomika.n\\Desktop\\Robot_Task\\Pages/../config.json</arg>
+<arg>BROWSER</arg>
+<status status="PASS" start="2025-09-02T13:07:21.708711" elapsed="0.000920"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:21.710571" level="INFO">Opening browser 'chrome' to base url 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'.</msg>
+<arg>${url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-02T13:07:21.710063" elapsed="4.849719"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-02T13:07:26.560251" elapsed="0.033221"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:21.706306" elapsed="4.887379"/>
+</kw>
+<kw name="Enter Credentials" owner="Form_Page">
+<kw name="Load Env" owner="env_loader">
+<arg>${ENV_FILE}</arg>
+<doc>Load environment variables from a .env file</doc>
+<status status="PASS" start="2025-09-02T13:07:26.595458" elapsed="0.001547"/>
+</kw>
+<kw name="Get Env Variable" owner="env_loader">
+<msg time="2025-09-02T13:07:26.597783" level="INFO">${USERNAME} = Admin</msg>
+<var>${USERNAME}</var>
+<arg>USERNAME</arg>
+<doc>Fetch a variable from environment</doc>
+<status status="PASS" start="2025-09-02T13:07:26.597496" elapsed="0.000427"/>
+</kw>
+<kw name="Get Env Variable" owner="env_loader">
+<msg time="2025-09-02T13:07:26.598211" level="INFO">${PASSWORD} = admin123</msg>
+<var>${PASSWORD}</var>
+<arg>PASSWORD</arg>
+<doc>Fetch a variable from environment</doc>
+<status status="PASS" start="2025-09-02T13:07:26.598067" elapsed="0.000180"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${USERNAME_FIELD}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T13:07:26.598394" elapsed="0.493973"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:27.092813" level="INFO">Typing text 'Admin' into text field '//input[@name='username']'.</msg>
+<arg>${USERNAME_FIELD}</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:27.092549" elapsed="0.100760"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:27.194165" level="INFO">Typing text 'admin123' into text field '//input[@name='password']'.</msg>
+<arg>${PASSWORD_FIELD}</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:27.193755" elapsed="0.106481"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:26.594818" elapsed="0.705630"/>
+</kw>
+<kw name="Click Login" owner="Form_Page">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:27.301531" level="INFO">Clicking button '//button[@type='submit']'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:27.301285" elapsed="0.074003"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:27.300892" elapsed="0.074504"/>
+</kw>
+<kw name="Verify Successful Login" owner="Form_Page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${DASHBOARD}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T13:07:27.375967" elapsed="1.847228"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:29.235494" level="INFO">Current page contains element '//h6[text()='Dashboard']'.</msg>
+<arg>${DASHBOARD}</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2025-09-02T13:07:29.223725" elapsed="0.011986"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:27.375717" elapsed="1.860259"/>
+</kw>
+<kw name="click on myinfo" owner="Form_Page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:29.238306" level="INFO">Clicking element '//span[text()='My Info']'.</msg>
+<arg>${MY_INFO}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:29.237785" elapsed="1.114525"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${FIRST_NAME}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-09-02T13:07:30.352673" elapsed="0.680864"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:29.236948" elapsed="1.796754"/>
+</kw>
+<kw name="Fill First Name" owner="Form_Page">
+<kw name="Load Env" owner="env_loader">
+<doc>Load environment variables from a .env file</doc>
+<status status="PASS" start="2025-09-02T13:07:31.034801" elapsed="0.000751"/>
+</kw>
+<kw name="Get Env Variable" owner="env_loader">
+<msg time="2025-09-02T13:07:31.036053" level="INFO">${MYFIRSTNAME} = Hema</msg>
+<var>${MYFIRSTNAME}</var>
+<arg>MYFIRST_NAME</arg>
+<doc>Fetch a variable from environment</doc>
+<status status="PASS" start="2025-09-02T13:07:31.035746" elapsed="0.000359"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:31.036596" level="INFO">Clicking element '//input[@name='firstName']'.</msg>
+<arg>${FIRSTNAME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:31.036287" elapsed="0.880420"/>
+</kw>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:31.918416" level="INFO">Sending key(s) ('CTRL+A+DELETE',) to //input[@name='firstName'] element.</msg>
+<msg time="2025-09-02T13:07:32.236525" level="INFO">Pressing special key CONTROL down.</msg>
+<msg time="2025-09-02T13:07:32.236700" level="INFO">Sending key A</msg>
+<msg time="2025-09-02T13:07:32.236783" level="INFO">Pressing special key DELETE down.</msg>
+<msg time="2025-09-02T13:07:32.236834" level="INFO">Releasing special key CONTROL.</msg>
+<msg time="2025-09-02T13:07:32.236874" level="INFO">Releasing special key DELETE.</msg>
+<arg>${FIRSTNAME}</arg>
+<arg>CTRL+A+DELETE</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2025-09-02T13:07:31.917186" elapsed="0.339443"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:32.258130" level="INFO">Typing text 'Hema' into text field '//input[@name='firstName']'.</msg>
+<arg>${FIRSTNAME}</arg>
+<arg>${MYFIRSTNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:32.257171" elapsed="0.119728"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:31.034256" elapsed="1.342934"/>
+</kw>
+<kw name="Fill Middle Name" owner="Form_Page">
+<kw name="Load Env" owner="env_loader">
+<doc>Load environment variables from a .env file</doc>
+<status status="PASS" start="2025-09-02T13:07:32.378950" elapsed="0.001239"/>
+</kw>
+<kw name="Get Env Variable" owner="env_loader">
+<msg time="2025-09-02T13:07:32.380921" level="INFO">${MYMIDDLENAME} = Gowda</msg>
+<var>${MYMIDDLENAME}</var>
+<arg>MYMIDDLE_NAME</arg>
+<doc>Fetch a variable from environment</doc>
+<status status="PASS" start="2025-09-02T13:07:32.380527" elapsed="0.000478"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:32.381857" level="INFO">Clicking element '//input[@name='middleName']'.</msg>
+<arg>${MIDDLE_NAME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:32.381313" elapsed="0.188931"/>
+</kw>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:32.572502" level="INFO">Sending key(s) ('CTRL+A+DELETE',) to //input[@name='middleName'] element.</msg>
+<msg time="2025-09-02T13:07:32.880737" level="INFO">Pressing special key CONTROL down.</msg>
+<msg time="2025-09-02T13:07:32.880954" level="INFO">Sending key A</msg>
+<msg time="2025-09-02T13:07:32.881053" level="INFO">Pressing special key DELETE down.</msg>
+<msg time="2025-09-02T13:07:32.881129" level="INFO">Releasing special key CONTROL.</msg>
+<msg time="2025-09-02T13:07:32.881199" level="INFO">Releasing special key DELETE.</msg>
+<arg>${MIDDLE_NAME}</arg>
+<arg>CTRL+A+DELETE</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2025-09-02T13:07:32.570865" elapsed="0.345241"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:32.917431" level="INFO">Typing text 'Gowda' into text field '//input[@name='middleName']'.</msg>
+<arg>${MIDDLE_NAME}</arg>
+<arg>${MYMIDDLENAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:32.916638" elapsed="0.191050"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:32.378242" elapsed="0.729874"/>
+</kw>
+<kw name="Fill Last Name" owner="Form_Page">
+<kw name="Load Env" owner="env_loader">
+<doc>Load environment variables from a .env file</doc>
+<status status="PASS" start="2025-09-02T13:07:33.110235" elapsed="0.001724"/>
+</kw>
+<kw name="Get Env Variable" owner="env_loader">
+<msg time="2025-09-02T13:07:33.113108" level="INFO">${MYLASTNAME} = RN</msg>
+<var>${MYLASTNAME}</var>
+<arg>MYLAST_NAME</arg>
+<doc>Fetch a variable from environment</doc>
+<status status="PASS" start="2025-09-02T13:07:33.112496" elapsed="0.000730"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:33.114605" level="INFO">Clicking element '//input[@name='lastName']'.</msg>
+<arg>${LAST_NAME}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:33.113704" elapsed="0.196407"/>
+</kw>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:33.311258" level="INFO">Sending key(s) ('CTRL+A+DELETE',) to //input[@name='lastName'] element.</msg>
+<msg time="2025-09-02T13:07:33.605483" level="INFO">Pressing special key CONTROL down.</msg>
+<msg time="2025-09-02T13:07:33.605666" level="INFO">Sending key A</msg>
+<msg time="2025-09-02T13:07:33.605770" level="INFO">Pressing special key DELETE down.</msg>
+<msg time="2025-09-02T13:07:33.605853" level="INFO">Releasing special key CONTROL.</msg>
+<msg time="2025-09-02T13:07:33.606230" level="INFO">Releasing special key DELETE.</msg>
+<arg>${LAST_NAME}</arg>
+<arg>CTRL+A+DELETE</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2025-09-02T13:07:33.310528" elapsed="0.343783"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:33.656644" level="INFO">Typing text 'RN' into text field '//input[@name='lastName']'.</msg>
+<arg>${LAST_NAME}</arg>
+<arg>${MYLASTNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:33.654999" elapsed="0.176049"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:33.109132" elapsed="0.722218"/>
+</kw>
+<kw name="Fill Employee Id" owner="Form_Page">
+<kw name="Load Env" owner="env_loader">
+<doc>Load environment variables from a .env file</doc>
+<status status="PASS" start="2025-09-02T13:07:33.832783" elapsed="0.001568"/>
+</kw>
+<kw name="Get Env Variable" owner="env_loader">
+<msg time="2025-09-02T13:07:33.835477" level="INFO">${MYEMPLOYEEID} = ZT2421</msg>
+<var>${MYEMPLOYEEID}</var>
+<arg>MYEMPLOYEE_ID</arg>
+<doc>Fetch a variable from environment</doc>
+<status status="PASS" start="2025-09-02T13:07:33.834746" elapsed="0.000877"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:33.836920" level="INFO">Clicking element '//label[text()='Employee Id']/../following-sibling::div/input'.</msg>
+<arg>${EMPLOYEE_ID}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:33.836196" elapsed="0.174650"/>
+</kw>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:34.012484" level="INFO">Sending key(s) ('CTRL+A+DELETE',) to //label[text()='Employee Id']/../following-sibling::div/input element.</msg>
+<msg time="2025-09-02T13:07:34.331700" level="INFO">Pressing special key CONTROL down.</msg>
+<msg time="2025-09-02T13:07:34.331876" level="INFO">Sending key A</msg>
+<msg time="2025-09-02T13:07:34.331980" level="INFO">Pressing special key DELETE down.</msg>
+<msg time="2025-09-02T13:07:34.332064" level="INFO">Releasing special key CONTROL.</msg>
+<msg time="2025-09-02T13:07:34.332141" level="INFO">Releasing special key DELETE.</msg>
+<arg>${EMPLOYEE_ID}</arg>
+<arg>CTRL+A+DELETE</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2025-09-02T13:07:34.011373" elapsed="0.356053"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:34.369033" level="INFO">Typing text 'ZT2421' into text field '//label[text()='Employee Id']/../following-sibling::div/input'.</msg>
+<arg>${EMPLOYEE_ID}</arg>
+<arg>${MYEMPLOYEEID}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:34.367959" elapsed="0.169528"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:33.832144" elapsed="0.705872"/>
+</kw>
+<kw name="Fill other Id" owner="Form_Page">
+<kw name="Load Env" owner="env_loader">
+<doc>Load environment variables from a .env file</doc>
+<status status="PASS" start="2025-09-02T13:07:34.540470" elapsed="0.001484"/>
+</kw>
+<kw name="Get Env Variable" owner="env_loader">
+<msg time="2025-09-02T13:07:34.542920" level="INFO">${MYOTHERID} = 4MH21EC010</msg>
+<var>${MYOTHERID}</var>
+<arg>MYOTHER_ID</arg>
+<doc>Fetch a variable from environment</doc>
+<status status="PASS" start="2025-09-02T13:07:34.542374" elapsed="0.000673"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:34.544125" level="INFO">Clicking element '//label[text()='Other Id']/../following-sibling::div/input'.</msg>
+<arg>${OTHER_ID_XPATH}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:34.543466" elapsed="0.129845"/>
+</kw>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:34.674462" level="INFO">Sending key(s) ('CTRL+A+DELETE',) to //label[text()='Other Id']/../following-sibling::div/input element.</msg>
+<msg time="2025-09-02T13:07:34.987829" level="INFO">Pressing special key CONTROL down.</msg>
+<msg time="2025-09-02T13:07:34.988013" level="INFO">Sending key A</msg>
+<msg time="2025-09-02T13:07:34.988115" level="INFO">Pressing special key DELETE down.</msg>
+<msg time="2025-09-02T13:07:34.988204" level="INFO">Releasing special key CONTROL.</msg>
+<msg time="2025-09-02T13:07:34.988287" level="INFO">Releasing special key DELETE.</msg>
+<arg>${OTHER_ID_XPATH}</arg>
+<arg>CTRL+A+DELETE</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2025-09-02T13:07:34.673712" elapsed="0.353714"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:35.028737" level="INFO">Typing text '4MH21EC010' into text field '//label[text()='Other Id']/../following-sibling::div/input'.</msg>
+<arg>${OTHER_ID_XPATH}</arg>
+<arg>${MYOTHERID}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:35.027908" elapsed="0.138919"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:34.539585" elapsed="0.627472"/>
+</kw>
+<kw name="Fill Driver License" owner="Form_Page">
+<kw name="Load Env" owner="env_loader">
+<doc>Load environment variables from a .env file</doc>
+<status status="PASS" start="2025-09-02T13:07:35.168173" elapsed="0.000897"/>
+</kw>
+<kw name="Get Env Variable" owner="env_loader">
+<msg time="2025-09-02T13:07:35.169706" level="INFO">${MYDEIVERLICENSE} = 24210530</msg>
+<var>${MYDEIVERLICENSE}</var>
+<arg>DRIVER_LICENSE</arg>
+<doc>Fetch a variable from environment</doc>
+<status status="PASS" start="2025-09-02T13:07:35.169360" elapsed="0.000410"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:35.170521" level="INFO">Clicking element '//div[label[text()="Driver's License Number"]]/following-sibling::div/input'.</msg>
+<arg>${LICENSE_NO_XPATH}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:35.170029" elapsed="0.100998"/>
+</kw>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:35.272222" level="INFO">Sending key(s) ('CTRL+A+DELETE',) to //div[label[text()="Driver's License Number"]]/following-sibling::div/input element.</msg>
+<msg time="2025-09-02T13:07:35.560005" level="INFO">Pressing special key CONTROL down.</msg>
+<msg time="2025-09-02T13:07:35.560265" level="INFO">Sending key A</msg>
+<msg time="2025-09-02T13:07:35.560389" level="INFO">Pressing special key DELETE down.</msg>
+<msg time="2025-09-02T13:07:35.560481" level="INFO">Releasing special key CONTROL.</msg>
+<msg time="2025-09-02T13:07:35.560569" level="INFO">Releasing special key DELETE.</msg>
+<arg>${LICENSE_NO_XPATH}</arg>
+<arg>CTRL+A+DELETE</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2025-09-02T13:07:35.271339" elapsed="0.323507"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:35.596299" level="INFO">Typing text '24210530' into text field '//div[label[text()="Driver's License Number"]]/following-sibling::div/input'.</msg>
+<arg>${LICENSE_NO_XPATH}</arg>
+<arg>${MYDEIVERLICENSE}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:35.595284" elapsed="0.165493"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:35.167639" elapsed="0.593545"/>
+</kw>
+<kw name="Fill Driver license Expiry Date" owner="Form_Page">
+<kw name="Load Env" owner="env_loader">
+<doc>Load environment variables from a .env file</doc>
+<status status="PASS" start="2025-09-02T13:07:35.763267" elapsed="0.002047"/>
+</kw>
+<kw name="Get Env Variable" owner="env_loader">
+<msg time="2025-09-02T13:07:35.767602" level="INFO">${EXPIRYDATE} = 2026-10-18</msg>
+<var>${EXPIRYDATE}</var>
+<arg>LICENSE_EXP</arg>
+<doc>Fetch a variable from environment</doc>
+<status status="PASS" start="2025-09-02T13:07:35.766957" elapsed="0.000956"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:35.769195" level="INFO">Clicking element '//div[label[text()='License Expiry Date']]/following-sibling::div//input'.</msg>
+<arg>${LICENSE_EXP_XPATH}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:35.768468" elapsed="0.167267"/>
+</kw>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:35.936938" level="INFO">Sending key(s) ('CTRL+A+DELETE',) to //div[label[text()='License Expiry Date']]/following-sibling::div//input element.</msg>
+<msg time="2025-09-02T13:07:36.239023" level="INFO">Pressing special key CONTROL down.</msg>
+<msg time="2025-09-02T13:07:36.239217" level="INFO">Sending key A</msg>
+<msg time="2025-09-02T13:07:36.239322" level="INFO">Pressing special key DELETE down.</msg>
+<msg time="2025-09-02T13:07:36.239406" level="INFO">Releasing special key CONTROL.</msg>
+<msg time="2025-09-02T13:07:36.239482" level="INFO">Releasing special key DELETE.</msg>
+<arg>${LICENSE_EXP_XPATH}</arg>
+<arg>CTRL+A+DELETE</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2025-09-02T13:07:35.936113" elapsed="0.338975"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:36.276309" level="INFO">Typing text '2026-10-18' into text field '//div[label[text()='License Expiry Date']]/following-sibling::div//input'.</msg>
+<arg>${LICENSE_EXP_XPATH}</arg>
+<arg>${EXPIRYDATE}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:36.275588" elapsed="0.121297"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-02T13:07:37.398451" level="INFO">Slept 1 second.</msg>
+<arg>1</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-02T13:07:36.397334" elapsed="1.001488"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:35.762244" elapsed="1.636967"/>
+</kw>
+<kw name="Nationality" owner="Form_Page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:37.402609" level="INFO">Clicking element '//label[text()='Nationality']/../following-sibling::div//div[contains(@class,'oxd-select-text')]'.</msg>
+<arg>${NATIONALITY_XPATH}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:37.401743" elapsed="0.207725"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:37.610359" level="INFO">Clicking element '//div[@role='option' and normalize-space()='Indian']'.</msg>
+<arg>//div[@role='option' and normalize-space()='Indian']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:37.609866" elapsed="0.187061"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-02T13:07:38.798345" level="INFO">Slept 1 second.</msg>
+<arg>1</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-02T13:07:37.797312" elapsed="1.001310"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:37.400619" elapsed="1.398281"/>
+</kw>
+<kw name="Marital Status" owner="Form_Page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:38.801694" level="INFO">Clicking element '//label[text()='Marital Status']/following::div[@class='oxd-select-text oxd-select-text--active'][1]'.</msg>
+<arg>${MARITAL_STATUS_XPATH}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:38.801058" elapsed="0.145389"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:38.947488" level="INFO">Clicking element '//div[@role='listbox']//span[text()='Single']'.</msg>
+<arg>${STATUS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:38.946877" elapsed="0.104844"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:38.800176" elapsed="0.251822"/>
+</kw>
+<kw name="Date of Birth" owner="Form_Page">
+<kw name="Load Env" owner="env_loader">
+<doc>Load environment variables from a .env file</doc>
+<status status="PASS" start="2025-09-02T13:07:39.053941" elapsed="0.001372"/>
+</kw>
+<kw name="Get Env Variable" owner="env_loader">
+<msg time="2025-09-02T13:07:39.056184" level="INFO">${DATE_OF_BIRTH} = 2003-03-24</msg>
+<var>${DATE_OF_BIRTH}</var>
+<arg>DATEOFBIRTH</arg>
+<doc>Fetch a variable from environment</doc>
+<status status="PASS" start="2025-09-02T13:07:39.055703" elapsed="0.000582"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:39.057161" level="INFO">Clicking element '//label[text()='Date of Birth']/../following-sibling::div//input'.</msg>
+<arg>${DOB_XPATH}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:39.056632" elapsed="0.184142"/>
+</kw>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:39.241968" level="INFO">Sending key(s) ('CTRL+A+DELETE',) to //label[text()='Date of Birth']/../following-sibling::div//input element.</msg>
+<msg time="2025-09-02T13:07:39.554577" level="INFO">Pressing special key CONTROL down.</msg>
+<msg time="2025-09-02T13:07:39.554761" level="INFO">Sending key A</msg>
+<msg time="2025-09-02T13:07:39.554866" level="INFO">Pressing special key DELETE down.</msg>
+<msg time="2025-09-02T13:07:39.554953" level="INFO">Releasing special key CONTROL.</msg>
+<msg time="2025-09-02T13:07:39.555031" level="INFO">Releasing special key DELETE.</msg>
+<arg>${DOB_XPATH}</arg>
+<arg>CTRL+A+DELETE</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2025-09-02T13:07:39.240960" elapsed="0.343977"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:39.586299" level="INFO">Typing text '2003-03-24' into text field '//label[text()='Date of Birth']/../following-sibling::div//input'.</msg>
+<arg>${DOB_XPATH}</arg>
+<arg>${DATE_OF_BIRTH}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:39.585531" elapsed="0.157905"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-02T13:07:43.744658" level="INFO">Slept 4 seconds.</msg>
+<arg>4</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-02T13:07:39.743695" elapsed="4.001233"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:39.053336" elapsed="4.691849"/>
+</kw>
+<kw name="Gender Female" owner="Form_Page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:43.747906" level="INFO">Clicking element '//label[text()='Female']/span'.</msg>
+<arg>${GENDER_FEMALE_XPATH}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:43.747339" elapsed="0.176542"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:43.746380" elapsed="0.177844"/>
+</kw>
+<kw name="Click Save Button" owner="Form_Page">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:43.926460" level="INFO">Clicking button '//button[normalize-space()='Save']'.</msg>
+<arg>${SAVE_BUTTON_XPATH}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:43.925739" elapsed="0.206789"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-02T13:07:47.134176" level="INFO">Slept 3 seconds.</msg>
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-02T13:07:44.133143" elapsed="3.001302"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:43.924997" elapsed="3.209699"/>
+</kw>
+<kw name="Click on Dashboard" owner="Form_Page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:47.137929" level="INFO">Clicking element '//span[text()='Dashboard']'.</msg>
+<arg>${DASHBOARD_LOGOUT}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:47.137289" elapsed="0.958266"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-02T13:07:50.097064" level="INFO">Slept 2 seconds.</msg>
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-02T13:07:48.095972" elapsed="2.001362"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:47.136143" elapsed="2.961452"/>
+</kw>
+<kw name="click on logout" owner="Form_Page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:50.100101" level="INFO">Clicking element '//i[@class='oxd-icon bi-caret-down-fill oxd-userdropdown-icon']'.</msg>
+<arg>${LOGOUT_LOCATORS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:50.099534" elapsed="0.182596"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:50.098679" elapsed="0.183733"/>
+</kw>
+<kw name="select logout" owner="Form_Page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:50.285030" level="INFO">Clicking element '//a[text()='Logout']'.</msg>
+<arg>${LOGOUT}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:50.284449" elapsed="0.918899"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:50.283533" elapsed="0.920200"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-02T13:07:53.205961" level="INFO">Slept 2 seconds.</msg>
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-02T13:07:51.204696" elapsed="2.001538"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:21.704932" elapsed="31.502369"/>
+</test>
+<status status="PASS" start="2025-09-02T13:07:21.668364" elapsed="31.541235"/>
+</suite>
+<suite id="s1-s3" name="Invalid Login" source="C:\Users\bhoomika.n\Desktop\Robot_Task\tests\Invalid_Login.robot">
+<test id="s1-s3-t1" name="Invalid login Test" line="9">
+<kw name="Open OrangeHRM Login Page" owner="login_page">
+<kw name="Get Json Value" owner="env_loader">
+<msg time="2025-09-02T13:07:53.250548" level="INFO">${url} = https://opensource-demo.orangehrmlive.com/web/index.php/auth/login</msg>
+<var>${url}</var>
+<arg>C:\\Users\\bhoomika.n\\Desktop\\Robot_Task\\Pages/../config.json</arg>
+<arg>URL</arg>
+<status status="PASS" start="2025-09-02T13:07:53.248921" elapsed="0.002194"/>
+</kw>
+<kw name="Get Json Value" owner="env_loader">
+<msg time="2025-09-02T13:07:53.253305" level="INFO">${browser} = chrome</msg>
+<var>${browser}</var>
+<arg>C:\\Users\\bhoomika.n\\Desktop\\Robot_Task\\Pages/../config.json</arg>
+<arg>BROWSER</arg>
+<status status="PASS" start="2025-09-02T13:07:53.251642" elapsed="0.001854"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:53.255493" level="INFO">Opening browser 'chrome' to base url 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'.</msg>
+<arg>${url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-02T13:07:53.254644" elapsed="4.474094"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-02T13:07:57.729311" elapsed="0.031674"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:53.247872" elapsed="4.513629"/>
+</kw>
+<kw name="Invalid Login" owner="login_page">
+<kw name="Get Json Value" owner="env_loader">
+<msg time="2025-09-02T13:07:57.764970" level="INFO">${invaliduser} = ADMIN</msg>
+<var>${invaliduser}</var>
+<arg>C:\\Users\\bhoomika.n\\Desktop\\Robot_Task\\Pages/../config.json</arg>
+<arg>INVALIDUSER</arg>
+<status status="PASS" start="2025-09-02T13:07:57.763860" elapsed="0.001229"/>
+</kw>
+<kw name="Get Json Value" owner="env_loader">
+<msg time="2025-09-02T13:07:57.765978" level="INFO">${invalidpassword} = PASSWORD</msg>
+<var>${invalidpassword}</var>
+<arg>C:\\Users\\bhoomika.n\\Desktop\\Robot_Task\\Pages/../config.json</arg>
+<arg>INVALIDPASSWORD</arg>
+<status status="PASS" start="2025-09-02T13:07:57.765431" elapsed="0.000602"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${USERNAME_FIELD}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T13:07:57.766331" elapsed="0.622802"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:58.390384" level="INFO">Typing text 'ADMIN' into text field '//input[@name='username']'.</msg>
+<arg>${USERNAME_FIELD}</arg>
+<arg>${invaliduser}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:58.389617" elapsed="0.145944"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:58.536913" level="INFO">Typing text 'PASSWORD' into text field '//input[@name='password']'.</msg>
+<arg>${PASSWORD_FIELD}</arg>
+<arg>${invalidpassword}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:58.536026" elapsed="0.191724"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:57.763038" elapsed="0.965006"/>
+</kw>
+<kw name="Click Login" owner="login_page">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:07:58.730784" level="INFO">Clicking button '//button[@type='submit']'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:07:58.730017" elapsed="0.201450"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:58.729116" elapsed="0.202562"/>
+</kw>
+<kw name="Verify Error Page" owner="login_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ERROR_MESSAGE}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T13:07:58.932984" elapsed="1.642037"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:08:00.592844" level="INFO">Current page contains element '//div[@class='oxd-alert-content oxd-alert-content--error']'.</msg>
+<arg>${ERROR_MESSAGE}</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2025-09-02T13:08:00.575534" elapsed="0.017541"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:58.932348" elapsed="1.660985"/>
+</kw>
+<kw name="Close Browser Session" owner="login_page">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-09-02T13:08:00.595600" elapsed="2.246428"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:08:00.594690" elapsed="2.247625"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:07:53.245340" elapsed="9.597906"/>
+</test>
+<status status="PASS" start="2025-09-02T13:07:53.212292" elapsed="9.632740"/>
+</suite>
+<suite id="s1-s4" name="Logout Test" source="C:\Users\bhoomika.n\Desktop\Robot_Task\tests\Logout_Test.robot">
+<test id="s1-s4-t1" name="Valid Login Test" line="7">
+<kw name="Open OrangeHRM Login Page" owner="Logout_Page">
+<kw name="Get Json Value" owner="env_loader">
+<msg time="2025-09-02T13:08:02.881518" level="INFO">${url} = https://opensource-demo.orangehrmlive.com/web/index.php/auth/login</msg>
+<var>${url}</var>
+<arg>C:\\Users\\bhoomika.n\\Desktop\\Robot_Task\\Pages/../config.json</arg>
+<arg>URL</arg>
+<status status="PASS" start="2025-09-02T13:08:02.879382" elapsed="0.002260"/>
+</kw>
+<kw name="Get Json Value" owner="env_loader">
+<msg time="2025-09-02T13:08:02.893778" level="INFO">${browser} = chrome</msg>
+<var>${browser}</var>
+<arg>C:\\Users\\bhoomika.n\\Desktop\\Robot_Task\\Pages/../config.json</arg>
+<arg>BROWSER</arg>
+<status status="PASS" start="2025-09-02T13:08:02.882067" elapsed="0.011849"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:08:02.895532" level="INFO">Opening browser 'chrome' to base url 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'.</msg>
+<arg>${url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-02T13:08:02.894541" elapsed="5.340102"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-02T13:08:08.234995" elapsed="0.034046"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:08:02.878096" elapsed="5.391107"/>
+</kw>
+<kw name="Enter Credentials" owner="Logout_Page">
+<kw name="Load Env" owner="env_loader">
+<arg>${ENV_FILE}</arg>
+<doc>Load environment variables from a .env file</doc>
+<status status="PASS" start="2025-09-02T13:08:08.270208" elapsed="0.000816"/>
+</kw>
+<kw name="Get Env Variable" owner="env_loader">
+<msg time="2025-09-02T13:08:08.271618" level="INFO">${USERNAME} = Admin</msg>
+<var>${USERNAME}</var>
+<arg>USERNAME</arg>
+<doc>Fetch a variable from environment</doc>
+<status status="PASS" start="2025-09-02T13:08:08.271238" elapsed="0.000435"/>
+</kw>
+<kw name="Get Env Variable" owner="env_loader">
+<msg time="2025-09-02T13:08:08.272608" level="INFO">${PASSWORD} = admin123</msg>
+<var>${PASSWORD}</var>
+<arg>PASSWORD</arg>
+<doc>Fetch a variable from environment</doc>
+<status status="PASS" start="2025-09-02T13:08:08.271946" elapsed="0.000772"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${USERNAME_FIELD}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T13:08:08.272899" elapsed="0.477677"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:08:08.752219" level="INFO">Typing text 'Admin' into text field '//input[@name='username']'.</msg>
+<arg>${USERNAME_FIELD}</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:08:08.751163" elapsed="0.145744"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:08:08.899638" level="INFO">Typing text 'admin123' into text field '//input[@name='password']'.</msg>
+<arg>${PASSWORD_FIELD}</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:08:08.898393" elapsed="0.115209"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:08:08.269762" elapsed="0.744280"/>
+</kw>
+<kw name="Click Login" owner="Logout_Page">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:08:09.016497" level="INFO">Clicking button '//button[@type='submit']'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:08:09.015906" elapsed="0.198814"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:08:09.015114" elapsed="0.200042"/>
+</kw>
+<kw name="Verify Successful Login" owner="Logout_Page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${DASHBOARD}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T13:08:09.217468" elapsed="1.633972"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:08:10.887919" level="INFO">Current page contains element '//h6[text()='Dashboard']'.</msg>
+<arg>${DASHBOARD}</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2025-09-02T13:08:10.852031" elapsed="0.036016"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:08:09.216332" elapsed="1.671846"/>
+</kw>
+<kw name="click on logout" owner="Logout_Page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:08:10.889486" level="INFO">Clicking element '//i[@class='oxd-icon bi-caret-down-fill oxd-userdropdown-icon']'.</msg>
+<arg>${LOGOUT_LOCATORS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:08:10.889131" elapsed="0.087140"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:08:10.888682" elapsed="0.087857"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-02T13:08:13.978040" level="INFO">Slept 3 seconds.</msg>
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-02T13:08:10.977068" elapsed="3.001250"/>
+</kw>
+<kw name="select logout" owner="Logout_Page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:08:13.981187" level="INFO">Clicking element '//a[text()='Logout']'.</msg>
+<arg>${LOGOUT}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:08:13.980580" elapsed="1.012765"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:08:13.979618" elapsed="1.014044"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:08:02.876540" elapsed="12.117913"/>
+</test>
+<status status="PASS" start="2025-09-02T13:08:02.847775" elapsed="12.148886"/>
+</suite>
+<suite id="s1-s5" name="Valid Login" source="C:\Users\bhoomika.n\Desktop\Robot_Task\tests\Valid_Login.robot">
+<test id="s1-s5-t1" name="Valid Login Test" line="9">
+<kw name="Open OrangeHRM Login Page" owner="login_page">
+<kw name="Get Json Value" owner="env_loader">
+<msg time="2025-09-02T13:08:15.033130" level="INFO">${url} = https://opensource-demo.orangehrmlive.com/web/index.php/auth/login</msg>
+<var>${url}</var>
+<arg>C:\\Users\\bhoomika.n\\Desktop\\Robot_Task\\Pages/../config.json</arg>
+<arg>URL</arg>
+<status status="PASS" start="2025-09-02T13:08:15.031211" elapsed="0.002096"/>
+</kw>
+<kw name="Get Json Value" owner="env_loader">
+<msg time="2025-09-02T13:08:15.034639" level="INFO">${browser} = chrome</msg>
+<var>${browser}</var>
+<arg>C:\\Users\\bhoomika.n\\Desktop\\Robot_Task\\Pages/../config.json</arg>
+<arg>BROWSER</arg>
+<status status="PASS" start="2025-09-02T13:08:15.033585" elapsed="0.001173"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:08:15.036452" level="INFO">Opening browser 'chrome' to base url 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'.</msg>
+<arg>${url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-02T13:08:15.035287" elapsed="4.733014"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-02T13:08:19.768944" elapsed="0.037639"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:08:15.030080" elapsed="4.776742"/>
+</kw>
+<kw name="Enter Credentials" owner="login_page">
+<kw name="Load Env" owner="env_loader">
+<arg>${ENV_FILE}</arg>
+<doc>Load environment variables from a .env file</doc>
+<status status="PASS" start="2025-09-02T13:08:19.808252" elapsed="0.001360"/>
+</kw>
+<kw name="Get Env Variable" owner="env_loader">
+<msg time="2025-09-02T13:08:19.810498" level="INFO">${USERNAME} = Admin</msg>
+<var>${USERNAME}</var>
+<arg>USERNAME</arg>
+<doc>Fetch a variable from environment</doc>
+<status status="PASS" start="2025-09-02T13:08:19.810031" elapsed="0.000568"/>
+</kw>
+<kw name="Get Env Variable" owner="env_loader">
+<msg time="2025-09-02T13:08:19.811338" level="INFO">${PASSWORD} = admin123</msg>
+<var>${PASSWORD}</var>
+<arg>PASSWORD</arg>
+<doc>Fetch a variable from environment</doc>
+<status status="PASS" start="2025-09-02T13:08:19.810954" elapsed="0.000471"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${USERNAME_FIELD}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T13:08:19.811779" elapsed="0.513600"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:08:20.326349" level="INFO">Typing text 'Admin' into text field '//input[@name='username']'.</msg>
+<arg>${USERNAME_FIELD}</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:08:20.325726" elapsed="0.116857"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:08:20.443951" level="INFO">Typing text 'admin123' into text field '//input[@name='password']'.</msg>
+<arg>${PASSWORD_FIELD}</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:08:20.443011" elapsed="0.114911"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:08:19.807469" elapsed="0.750687"/>
+</kw>
+<kw name="Click Login" owner="login_page">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:08:20.560364" level="INFO">Clicking button '//button[@type='submit']'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-02T13:08:20.559654" elapsed="0.088250"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:08:20.558873" elapsed="0.089379"/>
+</kw>
+<kw name="Verify Successful Login" owner="login_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${DASHBOARD}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-02T13:08:20.650167" elapsed="1.836486"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2025-09-02T13:08:22.498082" level="INFO">Current page contains element '//h6[text()='Dashboard']'.</msg>
+<arg>${DASHBOARD}</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2025-09-02T13:08:22.487090" elapsed="0.011221"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:08:20.649175" elapsed="1.849381"/>
+</kw>
+<kw name="Close Browser Session" owner="login_page">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-09-02T13:08:22.500219" elapsed="2.206200"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:08:22.499426" elapsed="2.207311"/>
+</kw>
+<status status="PASS" start="2025-09-02T13:08:15.027771" elapsed="9.679862"/>
+</test>
+<status status="PASS" start="2025-09-02T13:08:15.000537" elapsed="9.709398"/>
+</suite>
+<status status="PASS" start="2025-09-02T13:07:09.109026" elapsed="75.603365"/>
+</suite>
+<statistics>
+<total>
+<stat pass="5" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="5" fail="0" skip="0">Tests</stat>
+<stat name="Empty Login" id="s1-s1" pass="1" fail="0" skip="0">Tests.Empty Login</stat>
+<stat name="Form Filling" id="s1-s2" pass="1" fail="0" skip="0">Tests.Form Filling</stat>
+<stat name="Invalid Login" id="s1-s3" pass="1" fail="0" skip="0">Tests.Invalid Login</stat>
+<stat name="Logout Test" id="s1-s4" pass="1" fail="0" skip="0">Tests.Logout Test</stat>
+<stat name="Valid Login" id="s1-s5" pass="1" fail="0" skip="0">Tests.Valid Login</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-09-02T13:07:09.537190" level="ERROR">Error in file 'C:\Users\bhoomika.n\Desktop\Robot_Task\tests\Empty_Login.robot' on line 5: Processing variable file '../Pages/login_page.robot' failed: Importing variable file '../Pages/login_page.robot' failed: ModuleNotFoundError: No module named '.'
+Traceback (most recent call last):
+  None
+PYTHONPATH:
+  C:\Users\bhoomika.n\AppData\Local\Programs\Python\Python313\Scripts\robot.exe
+  C:\Users\bhoomika.n\AppData\Local\Programs\Python\Python313\python313.zip
+  C:\Users\bhoomika.n\AppData\Local\Programs\Python\Python313\DLLs
+  C:\Users\bhoomika.n\AppData\Local\Programs\Python\Python313\Lib
+  C:\Users\bhoomika.n\AppData\Local\Programs\Python\Python313
+  C:\Users\bhoomika.n\AppData\Local\Programs\Python\Python313\Lib\site-packages</msg>
+<msg time="2025-09-02T13:07:53.234751" level="ERROR">Error in file 'C:\Users\bhoomika.n\Desktop\Robot_Task\tests\Invalid_Login.robot' on line 5: Processing variable file '../Pages/login_page.robot' failed: Importing variable file '../Pages/login_page.robot' failed: ModuleNotFoundError: No module named '.'
+Traceback (most recent call last):
+  None
+PYTHONPATH:
+  C:\Users\bhoomika.n\AppData\Local\Programs\Python\Python313\Scripts\robot.exe
+  C:\Users\bhoomika.n\AppData\Local\Programs\Python\Python313\python313.zip
+  C:\Users\bhoomika.n\AppData\Local\Programs\Python\Python313\DLLs
+  C:\Users\bhoomika.n\AppData\Local\Programs\Python\Python313\Lib
+  C:\Users\bhoomika.n\AppData\Local\Programs\Python\Python313
+  C:\Users\bhoomika.n\AppData\Local\Programs\Python\Python313\Lib\site-packages</msg>
+<msg time="2025-09-02T13:08:15.017366" level="ERROR">Error in file 'C:\Users\bhoomika.n\Desktop\Robot_Task\tests\Valid_Login.robot' on line 5: Processing variable file '../Pages/login_page.robot' failed: Importing variable file '../Pages/login_page.robot' failed: ModuleNotFoundError: No module named '.'
+Traceback (most recent call last):
+  None
+PYTHONPATH:
+  C:\Users\bhoomika.n\AppData\Local\Programs\Python\Python313\Scripts\robot.exe
+  C:\Users\bhoomika.n\AppData\Local\Programs\Python\Python313\python313.zip
+  C:\Users\bhoomika.n\AppData\Local\Programs\Python\Python313\DLLs
+  C:\Users\bhoomika.n\AppData\Local\Programs\Python\Python313\Lib
+  C:\Users\bhoomika.n\AppData\Local\Programs\Python\Python313
+  C:\Users\bhoomika.n\AppData\Local\Programs\Python\Python313\Lib\site-packages</msg>
+</errors>
+</robot>
